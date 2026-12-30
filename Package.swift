@@ -11,10 +11,10 @@ var binaryTarget: Target = .binaryTarget(
 )
 
 // CI will replace the nils with the actual values when building a release
-let version: String = "0.7.2"
+let version: String = "0.7.3"
 let binaryURL: String =
     "https://github.com/bparli/valhalla-mobile/releases/download/\(version)/valhalla-wrapper.xcframework.zip"
-let binaryChecksum: String = "b796597b45a2271290d78ea0c95d8811b20a0d227040152a3f2a162d136eeeef"
+let binaryChecksum: String = "bc24363db6a0610778983e8463d0c2ff27d4c141b55758a7e98a6aa91025132d"
 
 if !useLocalBinary {
     binaryTarget = .binaryTarget(
